@@ -1,0 +1,59 @@
+{
+  "sampling_rate_hz": 100,
+  "classification_window_samples": 256,
+  "classification_window_seconds": 2.56,
+  "stride_seconds": 2.56,
+  "matrix_shape": [
+    16,
+    16
+  ],
+  "matrix_fill": "16 consecutive samples per column",
+  "screening_window_seconds": 10.24,
+  "positive_label": 1,
+  "negative_label": 0,
+  "default_probability_threshold": 0.5,
+  "ensemble_members": 4,
+  "dropout_passes": 32,
+  "dropout_rate": 0.5,
+  "dropout_location": "after 384-unit fully connected layer only",
+  "row_branch_weight": 1.5,
+  "column_branch_weight": 1.0,
+  "hidden_dimension": 384,
+  "waveform_training_seeds": [
+    612357467,
+    820036731,
+    112613534,
+    276277649
+  ],
+  "noise_sampling_seeds": {
+    "train": 1563225651,
+    "validation": 743059903,
+    "test": 2896799330
+  },
+  "calibration_bins": 10,
+  "calibration_bin_edges": "equal width on [0,1]",
+  "calibration_weighting": "bin count",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "max_epochs": 64,
+  "early_stopping_patience": 8,
+  "checkpoint_metric": "validation accuracy",
+  "hyperparameter_sweep_performed": false,
+  "dropout_convergence_tested": false,
+  "ensemble_size_stability_tested": false,
+  "screening_window_samples": 1024,
+  "screening_overlap_seconds": 0,
+  "amplitude_threshold_counts": 188.36491,
+  "benford_threshold": 0.5,
+  "excluded_utc_start": "01:00:00",
+  "excluded_utc_end": "09:00:00",
+  "utc_rule": "Exclude both endpoints, based on the UTC start of each screening window.",
+  "filter_bandpass_hz": [
+    12,
+    17
+  ],
+  "filter_corners": 4,
+  "filter_zerophase": true,
+  "mc_dropout_inference_batch_size": 32
+}

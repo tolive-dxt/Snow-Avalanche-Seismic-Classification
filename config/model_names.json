@@ -1,0 +1,10 @@
+{
+  "OAON": "oaon",
+  "OAON-RemoveAttention": "remove_attention",
+  "OAON-RemoveLSTM": "remove_lstm",
+  "OAON-RemoveAttention&LSTM": "remove_attention_lstm",
+  "OAON-CNNonly": "cnn_only",
+  "OAON-CNNonly-Add": "cnn_only_add",
+  "SAE+RF": "sae",
+  "TAE+RF": "tae"
+}
